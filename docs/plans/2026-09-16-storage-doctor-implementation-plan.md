@@ -8,7 +8,7 @@
 
 **Tech Stack:** Rust (Tauri v2 + tokio + rusqlite WAL), React 19, Tailwind CSS v4, Lucide SVG, Web Clipboard API.
 
-**Spec:** `/home/hizam/proyek/adb-uninstaller/saranpengembangan.md`
+**Spec:** `~/proyek/adb-uninstaller/saranpengembangan.md`
 
 ## Global Constraints
 - Zero build-step / runtime bloat, colocation rule di React & Rust.
